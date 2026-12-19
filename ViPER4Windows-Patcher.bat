@@ -50,7 +50,7 @@ set /p "CMVAR=  Select option: "
 if "%CMVAR%"=="0" exit /B
 if "%CMVAR%"=="1" goto :PATCH_REGISTRY
 if "%CMVAR%"=="2" goto :LAUNCH_CONFIGURATOR
-if "%CMVAR%"=="3" goto :RESTART_AUDIO_SERVICE
+if "%CMVAR%"=="3" call :RESTART_AUDIO_SERVICE
 if "%CMVAR%"=="4" goto :SHOW_STATUS
 goto :CHOICE_MENU
 
@@ -169,7 +169,7 @@ cls
 title ViPER4Windows Patcher
 echo.
 echo  ============================================================
-echo    ViPER4Windows Patcher                              v%APPVAR%
+echo    ViPER4Windows Patcher                          Win11 %APPVAR%
 echo  ============================================================
 echo.
 goto :eof
